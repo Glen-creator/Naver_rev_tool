@@ -124,6 +124,7 @@ h1 mark{background:linear-gradient(transparent 62%,var(--gold-light) 62%);color:
 .checks li{background:var(--green-uplift);border-radius:var(--r-card);padding:16px}
 .checks h3{font-size:16px;font-weight:700;margin-bottom:4px}
 .checks p{font-size:14.5px;color:var(--on-dark-soft)}
+.checks p+p{margin-top:8px}
 .checks p b{color:var(--on-dark);font-weight:700}
 
 /* 크림 정보 영역 */
@@ -146,7 +147,11 @@ h1 mark{background:linear-gradient(transparent 62%,var(--gold-light) 62%);color:
 .tl{padding:18px 16px;display:flex;flex-direction:column;gap:16px}
 .tl .row{display:flex;flex-direction:column;gap:6px}
 .tl .lab{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:14px}
-.tl .lab b{font-weight:700}
+.tl .lab b{font-weight:700;display:inline-flex;align-items:center;gap:7px}
+.tl .legend{display:flex;flex-direction:column;gap:8px}
+.tl .sw{display:inline-block;width:20px;height:10px;border-radius:3px;background:var(--green-accent)}
+.tl .sw.b{background:linear-gradient(90deg,var(--green-accent) 50%,var(--green-house) 50%)}
+.tl .bar{height:38px!important}
 .tl .lab span{font-weight:700;color:var(--green);font-size:15px;white-space:nowrap}
 .tl .bar{height:34px;border-radius:8px;display:flex;overflow:hidden;background:repeating-linear-gradient(135deg,var(--ceramic) 0 6px,var(--cream) 6px 12px)}
 .tl .bar i{font-style:normal;display:flex;align-items:center;justify-content:center;font-size:13.5px;font-weight:700;white-space:nowrap;min-width:0}
@@ -238,13 +243,13 @@ h1 mark{background:linear-gradient(transparent 62%,var(--gold-light) 62%);color:
   <div class="head">
     <span class="label">셰프님이 하실 일</span>
     <h2>5단계로 끝납니다</h2>
-    <p class="sub">상품 세팅은 추후 연락드리겠습니다.</p>
+    <p class="sub">상품 세팅은 네이버에서 도와드립니다. 직접 세팅하지 않으셔도 됩니다.</p>
   </div>
   <ol class="steps">
     <li class="step">
       <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span>
       <div class="body">
-        <span class="n">STEP 1 · 12월 4일(금)까지</span>
+        <span class="n">STEP 1 · 12월 7일(월)까지</span>
         <h3>참여 신청하기</h3>
         <span class="who chef">셰프님</span>
         <p>맨 아래 <b>신청하기</b> 링크로 참여 여부를 알려 주세요. <b>선착순으로 마감합니다.</b></p>
@@ -254,25 +259,22 @@ h1 mark{background:linear-gradient(transparent 62%,var(--gold-light) 62%);color:
       <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3.5" width="16" height="17" rx="2.5"/><path d="M12 8.5v7M8.5 12h7"/></svg></span>
       <div class="body">
         <span class="n">STEP 2 · 12월 11일(금)까지</span>
-        <h3>네이버 예약 상품 세팅하기</h3>
-        <span class="who chef">셰프님</span>
-        <p>새 코스를 만들지 않습니다. <b>기존 코스에 샴페인&amp;캐비아만 추가</b>한 네이버 단독 상품을 하나 올립니다.</p>
-        <p><b>기존에 이미 전액 선결제 상품이 있다면 거기에 문구만 추가하셔도 됩니다.</b></p>
-        <div class="mock" aria-label="상품 세팅 예시">
-          <span class="cap">상품 세팅 예시</span>
-          <div class="field"><span class="k">상품명</span><span class="v">(네이버 단독) 평일 런치 + 샴페인&amp;캐비아</span></div>
-          <div class="field"><span class="k">온라인 선결제</span><span class="v">15만 원 (샴페인&amp;캐비아)</span></div>
-          <div class="field"><span class="k">코스 금액</span><span class="v">기존 방식대로 현장 결제</span></div>
-          <div class="opts">
-            <div class="opt on"><span class="dot"></span>15만 원 온라인 선결제 유지</div>
-            <div class="opt off"><span class="dot"></span>현장에서 취소 후 재결제</div>
-          </div>
+        <h3>네이버 예약 상품 세팅</h3>
+        <span class="who naver">네이버가 세팅 지원</span>
+        <p><b>상품 세팅은 네이버에서 도와드립니다. 직접 세팅하지 않으셔도 됩니다.</b> 12월 11일(금)까지 세팅을 완료할 예정입니다.</p>
+        <p>새 코스를 만들지 않고, 기존 코스에 샴페인&amp;캐비아만 추가한 예약 상품을 하나 올립니다. <b>코스 금액은 매장의 기존 방식대로 현장 결제</b>하시면 됩니다.</p>
+        <div class="mock" aria-label="네이버 예약 상품 예시">
+          <span class="cap">네이버 예약 상품 예시</span>
+          <div class="field"><span class="k">예약 상품</span><span class="v">평일 런치 + 샴페인&amp;캐비아</span></div>
+          <div class="field"><span class="k">온라인 선결제</span><span class="v">샴페인&amp;캐비아 150,000원</span></div>
         </div>
+        <p><b>기존에 이미 전액 선결제 상품이 있다면 거기에 문구만 추가하셔도 됩니다.</b></p>
         <details class="more" id="d-ops">
           <summary>예약 운영 상세</summary>
           <ul>
-            <li>네이버 단독 상품으로 판매할 <b>좌석을 따로 분리</b>해 주세요.</li>
-            <li>캐치테이블 연동 매장도 <b>이 상품만은 네이버 플레이스에서 따로 관리</b>합니다.</li>
+            <li>이 상품은 <b>네이버 플레이스에서 별도로 확인하고 관리</b>하셔야 합니다.</li>
+            <li>기획전 기간(12/16 ~ 1/15)에는 플레이스 관리 어드민을 캐치테이블과 별도로 사용합니다.</li>
+            <li>캐치테이블과 이 상품은 연동되지 않으므로 <b>네이버용 좌석을 별도로 구분</b>해 주셔야 합니다.</li>
           </ul>
         </details>
         <details class="more" id="d-pay">
@@ -335,7 +337,7 @@ h1 mark{background:linear-gradient(transparent 62%,var(--gold-light) 62%);color:
   <ul class="checks">
     <li><h3>15만 원은 온라인 선결제로 유지합니다</h3><p>코스 가격은 기존대로 현장 결제하셔도 됩니다. <b>샴페인&amp;캐비아 15만 원만 온라인 선결제로 받습니다.</b></p></li>
     <li><h3>선결제 건은 취소하시면 안 됩니다</h3><p>방문 후 주문을 취소하고 현장에서 카드로 다시 결제하는 방식은 이 상품에 쓸 수 없습니다.</p></li>
-    <li><h3>이 상품은 네이버에서 따로 관리합니다</h3><p>캐치테이블 연동 매장도 이 상품만은 네이버 플레이스에서 따로 관리하고, 판매할 좌석을 분리해 둡니다.</p></li>
+    <li><h3>이 상품은 네이버 플레이스에서 별도로 관리합니다</h3><p>이 상품은 네이버 플레이스에서 별도로 확인하고 관리하셔야 합니다. 기획전 기간(12/16 ~ 1/15)에는 플레이스 관리 어드민을 캐치테이블과 별도로 사용합니다.</p><p><b>캐치테이블과 이 상품은 연동되지 않으므로, 네이버용 좌석을 별도로 구분해 주셔야 합니다.</b></p></li>
   </ul>
 </div></section>
 
@@ -344,20 +346,17 @@ h1 mark{background:linear-gradient(transparent 62%,var(--gold-light) 62%);color:
   <div class="blk">
     <div class="head"><span class="label">기간</span><h2>12월에 예약받고, 1월 15일까지 방문</h2><p class="sub">기획전은 12월 31일에 끝나지만, 그때 받은 예약은 1월 15일 방문분까지 지원합니다.</p></div>
     <div class="card tl">
-      <div class="row">
-        <div class="lab"><b>기획전 예약 기간</b><span class="tnum">12.16 ~ 12.31</span></div>
-        <div class="bar"><i class="book tnum">16일</i></div>
+      <div class="legend">
+        <div class="lab"><b><i class="sw a"></i>예약 접수</b><span class="tnum">12.16 ~ 12.31 · 16일</span></div>
+        <div class="lab"><b><i class="sw b"></i>이용 가능</b><span class="tnum">12.16 ~ 1.15 · 31일</span></div>
       </div>
-      <div class="row">
-        <div class="lab"><b>이용 가능 기간</b><span class="tnum">12.16 ~ 1.15</span></div>
-        <div class="bar"><i class="use1 tnum">31일</i><i class="use2 tnum">기획전 종료 후 +15일</i></div>
-      </div>
+      <div class="bar"><i class="use1 tnum">예약 + 이용</i><i class="use2 tnum">이용만 +15일</i></div>
       <div class="ticks tnum"><span><b>12.16</b>시작</span><span><b>12.31</b>예약 마감</span><span><b>1.15</b>이용 종료</span></div>
       <p>12월 26일에 예약한 고객이 1월 10일에 방문해도 이용할 수 있습니다. 연말 수요를 미리 확보하고, 연초 평수기 객단가까지 올릴 수 있습니다.</p>
     </div>
     <ul class="card sched tnum">
-      <li><b>12.4 (금)</b><span>참여 신청 마감</span></li>
-      <li><b>12.11 (금)</b><span>예약 상품 세팅 완료 (추후 연락드립니다)</span></li>
+      <li><b>12.7 (월)</b><span>참여 신청 마감 (선착순)</span></li>
+      <li><b>12.11 (금)</b><span>예약 상품 세팅 완료 (네이버 지원)</span></li>
       <li><b>12.16 (수)</b><span>기획전 시작</span></li>
       <li><b>12.31 (목)</b><span>기획전 종료</span></li>
       <li><b>1.15 (금)</b><span>이용 완료분까지 상품 지원</span></li>
@@ -398,7 +397,7 @@ h1 mark{background:linear-gradient(transparent 62%,var(--gold-light) 62%);color:
     <ul class="card ch">
       <li><b>네이버/지도 앱 노출</b><span>일 10만 PV 구좌</span></li>
       <li><b>앱 푸시</b><span>파인다이닝 예약 고객 100만 명</span></li>
-      <li><b>인스타그램</b><span>펫투바하, 네이버 공식 계정 등</span></li>
+      <li><b>인스타그램</b><span>네이버 공식 계정 등</span></li>
           </ul>
   </div>
 
@@ -406,15 +405,15 @@ h1 mark{background:linear-gradient(transparent 62%,var(--gold-light) 62%);color:
 
 <footer class="band dark foot"><div class="in">
   <h2><em>선착순 마감</em>, 신청 순서대로 진행합니다.</h2>
-  <p class="sub">12월 4일(금)까지 아래 링크에서 신청해 주세요. 상품 세팅은 추후 연락드리겠습니다.</p>
+  <p class="sub">12월 7일(월)까지 아래 링크에서 신청해 주세요. 상품 세팅은 네이버에서 도와드립니다.</p>
   <a class="cta" href="https://naver.me/FhuOU36s" target="_blank" rel="noopener">신청하기 <span class="dday tnum" id="dday">(곧 마감)</span></a>
   <small>참여 업장 수와 노출 구좌는 운영 상황에 따라 변경될 수 있습니다. 주류가 포함된 상품으로 만 19세 이상 고객에게만 제공됩니다.</small>
 </div></footer>
 
 <script>
 (function(){
-  /* 신청 마감일: 2026-12-04(금) */
-  var DEADLINE=[2026,12,4];
+  /* 신청 마감일: 2026-12-07(월) */
+  var DEADLINE=[2026,12,7];
   var el=document.getElementById('dday');
   if(el){
     var n=new Date(), t=Date.UTC(n.getFullYear(),n.getMonth(),n.getDate()), d=Date.UTC(DEADLINE[0],DEADLINE[1]-1,DEADLINE[2]);
