@@ -19,6 +19,7 @@
   --green-uplift:#2b5148;
   --green-light:#d4e9e2;
   --gold:#cba258;
+  --red:#c82014;
   --gold-light:#dfc49d;
   --cream:#f2f0eb;
   --ceramic:#edebe9;
@@ -196,6 +197,8 @@ h1 mark{background:linear-gradient(transparent 62%,var(--gold-light) 62%);color:
 .ch span{color:var(--text-soft);font-size:14px;text-align:right}
 .info .mock,.info .more{background:var(--white);box-shadow:var(--shadow)}
 .info .mock .field{background:var(--cream);border-color:transparent}
+.info .mock .field.must{border:2px solid var(--red);background:var(--white)}
+.field .req{margin-top:6px;align-self:flex-start;font-size:13px;font-weight:700;color:var(--red);line-height:1.4}
 .note{font-size:13.5px;color:var(--text-soft)}
 .note b{color:var(--text);font-weight:700}
 .more{background:var(--cream);border-radius:var(--r-card);padding:0 14px}
@@ -386,7 +389,7 @@ h1 mark{background:linear-gradient(transparent 62%,var(--gold-light) 62%);color:
     <div class="mock" aria-label="네이버 예약 상품 예시">
     <span class="cap">네이버 예약 상품 예시</span>
     <div class="field"><span class="k">예약 상품</span><span class="v">평일 런치 + 샴페인&amp;캐비아</span></div>
-    <div class="field"><span class="k">온라인 선결제</span><span class="v">전액 (코스 금액 + 샴페인&amp;캐비아 150,000원)</span></div>
+    <div class="field must"><span class="k">온라인 선결제</span><span class="v">전액 (코스 금액 + 샴페인&amp;캐비아 150,000원)</span><span class="req">선결제 전액 상품 신설 or 변경 필요</span></div>
     </div>
     <details class="more" id="d-ops">
     <summary>예약 운영 상세</summary>
