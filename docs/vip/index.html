@@ -281,14 +281,13 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--green);outline-offs
 
     <div class="stat">
       <b class="st-t">플레이스 체류 시간</b>
-      <svg class="st-chart" viewBox="0 0 260 172" role="img" aria-label="스킨 컬러 적용 전과 후의 플레이스 체류 시간 비교 막대 그래프. 적용 후 20퍼센트 상승">
+      <svg class="st-chart" viewBox="0 0 260 172" role="img" aria-label="스킨 컬러 적용 전과 후의 플레이스 체류 시간 비교 막대 그래프. 적용 후 상승">
         <line x1="20" y1="140" x2="240" y2="140" stroke="rgba(255,255,255,.25)" stroke-width="1"/>
         <rect class="bar b1" x="42" y="50" width="62" height="90" rx="6" fill="#5d7f70"/>
         <rect class="bar b2" x="156" y="32" width="62" height="108" rx="6" fill="#03c75a"/>
         <g class="arw">
           <path d="M73 40 L178 20" stroke="#8ff0b9" stroke-width="2.5" stroke-linecap="round" fill="none"/>
           <path d="M168 13.5 L180 19.6 L171 29" stroke="#8ff0b9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-          <text x="112" y="16" text-anchor="middle" fill="#8ff0b9" font-size="21" font-weight="800">+<tspan id="cnt">20</tspan>%</text>
         </g>
         <text x="73" y="161" text-anchor="middle" fill="#cfe3d8" font-size="13">적용 전</text>
         <text x="187" y="161" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">스킨 컬러 적용 후</text>
@@ -447,7 +446,7 @@ var APPLY_URL = "";
     var els=document.querySelectorAll('.alert,.sh,.lead,.compare,.card,.stat,.note,.single,.bizcard');
     var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;
       e.target.classList.add('in');io.unobserve(e.target);
-      if(e.target.classList.contains('stat')){var n=document.getElementById('cnt'),t0=null;
+      if(e.target.classList.contains('stat')&&document.getElementById('cnt')){var n=document.getElementById('cnt'),t0=null;
         requestAnimationFrame(function f(t){t0=t0||t;var k=Math.min(1,(t-t0)/900);n.textContent=Math.round(20*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(f)})}
     })},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
     els.forEach(function(el){el.classList.add('rv-up');io.observe(el)});
